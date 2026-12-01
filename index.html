@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <title>Evently</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Evently</div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+        <ul class="nav-links">
+          <li><a href="#">Hem</a></li>
+          <li><a href="#">Evenemang</a></li>
+          <li><a href="#">Kategorier</a></li>
+          <li><a href="#">Om oss</a></li>
+          <li><a href="#">Kontakt</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <!-- Desktop: mellan Kontakt och Skapa konto -->
+          <button
+            type="button"
+            class="search-btn desktop-search"
+            aria-label="Sök"
+          >
+            <svg
+              class="search-icon"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+          </button>
+
+          <a href="/skapa-konto" class="signup-btn">Skapa konto</a>
+        </div>
+
+        <!-- Mobil: bredvid hamburgaren -->
+        <button type="button" class="search-btn mobile-search" aria-label="Sök">
+          <svg
+            class="search-icon"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+
+        <label for="menu-toggle" class="hamburger" aria-label="Öppna meny">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </nav>
+      <div class="hero-image"></div>
+      <section><!-- Hero: Rubrik, text, knappar + bildkollage --></section>
+    </header>
+
+    <main>
+      <section><!-- Sökformulär (<form>) --></section>
+      <section><!-- Populära evenemang med 6 st <article>-kort --></section>
+      <section><!-- 3 fördelar på ljusgrön bakgrund --></section>
+    </main>
+
+    <footer>
+      <!-- Logga/sociala medier, länkkolumner och <address> -->
+    </footer>
+  </body>
+</html>

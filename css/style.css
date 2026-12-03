@@ -15,3 +15,229 @@ body {
   margin: 0 auto;
   padding: 0 1.5rem;
 }
+/* sök funtione börjar här */
+.search-section {
+  background-color: #eff1ff;
+  border-radius: 16px;
+  padding: 2rem 2.25rem;
+  margin: 2rem 0;
+}
+
+.search-section h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0b1021;
+  margin-bottom: 1.25rem;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  align-items: end;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 46px;
+  padding: 0 0.9rem;
+  font-size: 0.95rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #6d28d9;
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.15);
+}
+
+.search-submit-btn {
+  height: 46px;
+  padding: 0 1.75rem;
+  background-color: #6d28d9;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.search-submit-btn:hover {
+  background-color: #5b21b6;
+}
+
+.search-submit-btn:focus-visible {
+  outline: 2px solid #4c1d95;
+  outline-offset: 2px;
+}
+
+/* bild galleri börjar här */
+
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 5px;
+  width: 100%;
+}
+
+.poto {
+  width: 310px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.photo-row {
+  border-radius: 15px;
+  margin-right: 20px;
+  padding: 10px;
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-left: 19px;
+}
+.kort {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+/* Etikett styleing */
+.etikett {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+/*
+features-section styleing börja här
+*/
+.features-section{
+    background-color:#c5fbc7a1;
+    display:flex;
+    align-items:center;
+    gap: 17px;
+    padding: 10px
+  
+}
+/*
+footer och inffromation classen styleing
+*/
+.infromation{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap:2rem;
+  background-color: #030619;
+  color: #eff1ff;
+  padding: 3rem;
+  
+}
+
+.mer-information > p{
+  font-size: small;
+  color: #b4bfd0e3;
+}
+
+/* Responsiv anpassning för mindre skärmar med media börjar här */
+@media (max-width: 850px) {
+  .search-section {
+    padding: 1.5rem;
+  }
+
+  .search-form {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .search-submit-btn {
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+
+  /* Anpassning för bilder på mobil */
+  .container {
+    height: 250px;
+  }
+
+  .poto {
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+  }
+  .how-to {
+    width: 100%; /* Gör att den anpassar sig efter föräldern */
+  }
+}
+
+
+/* Layout för att lägga avsnitten bredvid varandra på stora skärmar */
+@media (min-width: 769px) {
+  .recipe-content {
+    display: flex;
+    gap: 20px; /* Mellanrum mellan kolumnerna */
+    align-items: flex-start;
+    padding: 0 20px;
+  }
+
+  /* Ingredienser tar lite mindre plats (t.ex. 1 del) */
+  .recipe-content article:first-child {
+    flex: 1;
+    min-width: 220px;
+  }
+
+  /* Så här gör du tar mer plats (t.ex. 2 delar) */
+  .recipe-content article.how-to {
+    flex: 2;
+  }
+}
+
+/* På mobiler (skärmar mindre än 769px) hamnar de automatiskt under varandra */
+@media (max-width: 768px) {
+  .recipe-content {
+    display: block;
+    padding: 0;
+  }
+  
+  .features-section{
+  flex-direction: column;
+     align-items:center;
+    padding: 10px;
+
+}
+  
+  .infromation{
+    grid-template-columns: 1fr;
+    gap: 1.5 rem;
+  }
+}
+
+

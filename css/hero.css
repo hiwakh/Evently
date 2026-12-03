@@ -1,0 +1,101 @@
+/* jag användar fler css filer för att hålla koden 
+organiserad och lättare att underhålla. 
+Jag har skapat en separat css fil för hero 
+sektionen som heter hero.css. */
+
+/* style till hero sektionen */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: center;
+  gap: 3rem;
+  padding: 2.5rem 0;
+}
+
+.hero-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #6d28d9;
+  background-color: #f3e8ff;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+  font-weight: 800;
+  color: #0b1021;
+  margin-bottom: 1.25rem;
+}
+
+.hero-content p {
+  color: #4b5563;
+  margin-bottom: 1.75rem;
+  max-width: 46ch;
+}
+
+/* Flexbox är smidigt för knapparna på en rad */
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-primary {
+  background-color: #6d28d9;
+  color: #ffffff;
+  padding: 0.85rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #6d28d9;
+  border: 1.5px solid #ddd6fe;
+  padding: 0.85rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* CSS Grid gör kollaget superenkelt och exakt */
+.hero-collage {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1rem;
+  height: 440px;
+}
+
+.hero-collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.collage-main {
+  grid-row: span 2;
+}
+
+/* Mobil */
+@media (max-width: 850px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-collage {
+    height: 360px;
+  }
+  /*.hero-collage {
+    height: 115px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+  }*/
+}
